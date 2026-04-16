@@ -31,4 +31,6 @@ try:
     print(f"Login Status: {success_msg.text}")
 
 finally:
+    import time 
+    time.sleep(4)
     driver.quit()
